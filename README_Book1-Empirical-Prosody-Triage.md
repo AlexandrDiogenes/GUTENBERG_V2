@@ -1,3 +1,4 @@
+Archived version: https://doi.org/10.5281/zenodo.25065854
 # Book 1 — Empirical Prosody Triage
 ### How 1,191 Gutenberg poetry books were sorted into meters, in layers
 

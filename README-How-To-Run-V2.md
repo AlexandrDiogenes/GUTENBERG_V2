@@ -1,3 +1,5 @@
+Archived version: https://doi.org/10.5281/zenodo.25065854
+
 # Book 1 — Empirical Prosody
 ## README — Gutenberg Poetry Triage
 
