@@ -1,0 +1,177 @@
+=== CONTINUOUS / HIGH-VOLUME WORKS (25 books) ===
+
+GID: 8187 | industrious literary life. / "Come rest in this bosom, mine own stricken deer." / All that's Bright must Fade.
+Low-Parity Blocks: 265 | Sample at line 1198927:
+    Hat _versus_ Wig.
+    Here sleeps the Bard.
+    Here's the Bower.
+    Here, take My Heart.
+
+GID: 1365 | (From the PUBLISHER'S NOTE: "The present Household Edition of Mr. / verse that he wished to preserve, and all his translations except / in chronological order . . . Boston, Autumn, 1902." Houghton
+Low-Parity Blocks: 224 | Sample at line 538306:
+    The Musician's Tale
+    The Mother's Ghost
+    The Landlord's Tale
+    Flower-de-Luce
+
+GID: 28591 | honorable and lovely and of good report, things virtuous and / praiseworthy. / Houghton, Mifflin & Company, for the use of the poems and stanzas
+Low-Parity Blocks: 202 | Sample at line 2032987:
+    The world, at last, to freedom.
+    He has done the work of a true man--
+    Crown him, honor him, love him;
+    Weep over him, tears of woman,
+
+GID: 2620 | Mother Goose's Melodies      Unknown / Mary's Lamb                  Sarah Josepha Hale / Baby's Breakfast             Emilie Poulsson
+Low-Parity Blocks: 186 | Sample at line 780313:
+    Is gladly bruised to make me wine:
+    While ten thousand kings, as proud,
+    To carry up my train have bowed,
+    And a world of ladies send me
+
+GID: 23972 | Merely a few explanations of conditions which may be censured by / captious critics. / "A jest's prosperity lies in the ear
+Low-Parity Blocks: 163 | Sample at line 1690114:
+    When I woke and felt the need of extra covers in July.
+    In every life there comes a time of happiness supreme,
+    When joy becomes reality and not a glittering dream.
+    'Tis less appreciated, but it's worth a great deal more
+
+GID: 1304 | FOR this Anthology I have tried to range over the whole field of / English Verse from the beginning, or from the Thirteenth Century / to this closing year of the Nineteenth, and to choose the best.
+Low-Parity Blocks: 155 | Sample at line 495676:
+    If she be dangerous I will her pray;
+    If she weep, then bide I ne may:
+    Mine arms ben spread to clip her me to.
+    Cry once, I come: now, soul, assay
+
+GID: 24869 | *Translated into English Verse* / Canto II. Brahmá’s Visit / Canto III. The Argument.
+Low-Parity Blocks: 126 | Sample at line 1780067:
+    Fortune has set her mark on him.
+    Graced with a conch-shell’s triple line,
+    His throat displays the auspicious sign.(16)
+    High destiny is clear impressed
+
+GID: 34237 | _Send to the publishers for Complete Descriptive Catalogue_ / "_To add to golden numbers, golden numbers._" / _Then read from the treasured volume the poem of thy choice._
+Low-Parity Blocks: 122 | Sample at line 2450747:
+    _Hark! the numbers soft and clear_
+    _Gently steal upon the ear;_
+    _Now louder, and yet louder rise,_
+    _And fill with spreading sounds the skies;_
+
+GID: 2619 | Mother Goose's Melodies      Unknown / Mary's Lamb                  Sarah Josepha Hale / Baby's Breakfast             Emilie Poulsson
+Low-Parity Blocks: 116 | Sample at line 765267:
+    Last year, like all years, the rose and the thorn;
+    This year a wilderness maybe;
+    But heaven stooped under the roof on the morn
+    That it brought them only a baby.
+
+GID: 30501 | _All rights reserved, including that of translation into / foreign languages, including the Scandinavian. All dramatic and / acting rights, both professional and amateur, are reserved.
+Low-Parity Blocks: 100 | Sample at line 2176220:
+    Under the flower-white stars of tropic skies
+    Where soft black floating flowers turned to ... thine eyes.
+    I breathe, I breathe the perfume of thine hair:
+    Bury in thy deep hair my fevered face,
+
+GID: 937 | Father Ryan's Poems / In preparing this electronic text of Father Ryan's poems, / I was struck by the biased nature of the memoir included.
+Low-Parity Blocks: 99 | Sample at line 305806:
+    Long ago was I weary of noises
+    That fretted my soul with their din;
+    Long ago was I weary of places
+    Where I met but the human -- and sin.
+
+GID: 1852 | "Why, let the stricken deer go weep. / The hart ungalled play: / For some must watch, while some must sleep;
+Low-Parity Blocks: 98 | Sample at line 663026:
+    Take a heavy-wing'd flight, and grow busy as rooks;
+    And the postman (that Genius, indifferent and stern,
+    Who shakes out even-handed to all, from his urn,
+    Those lots which so often decide if our day
+
+GID: 1287 | Translated in the original metres / THE reluctance which must naturally be felt by any one in / venturing to give to the world a book such as the present, where
+Low-Parity Blocks: 94 | Sample at line 482803:
+    Lines on seeing Schiller's Skull
+    The Loving One once more
+    The Soldier's Consolation
+    Neither this nor that
+
+GID: 30599 | _All rights reserved, including that of translation into foreign / Mist in the valley, weeping mist / Beset my homeward way.
+Low-Parity Blocks: 93 | Sample at line 2190669:
+    A surge of bronze, too great, too grand,
+    To endure for more than a breath.
+    Only the billow and stream
+    Of muscle and flank and mane
+
+GID: 6652 | The design of the projector of this volume was, that it should / contain the Best of the shorter humorous poems in the literatures / Holmes, Saxe, and Lowell are, therefore, only REPRESENTED in this
+Low-Parity Blocks: 91 | Sample at line 1128868:
+    Faster than kisses or than death,
+    Thou in such a cloud dost bind us,
+    That our worst foes can not find us,
+    And ill fortune, that would thwart us
+
+GID: 27336 | Entered according to act of Congress, In the year 1897, by / In the office of the Librarian of Congress, at Washington. / _My love is young, so young;
+Low-Parity Blocks: 82 | Sample at line 1957582:
+    Has made it a downy nest._
+    _Ah, would she but fly to my breast,
+    My love who is young, so young;
+    I have made her a downy nest
+
+GID: 2621 | Mother Goose's Melodies      Unknown / Mary's Lamb                  Sarah Josepha Hale / Baby's Breakfast             Emilie Poulsson
+Low-Parity Blocks: 81 | Sample at line 806078:
+    Where the baffling Vision gleams
+    Till I overtake my dreams,
+    And the impossible be done
+    When the Wish and Deed grow one!
+
+GID: 38520 | Hakon's Lay / Fancies about a Rosebud / Opening Poem to A Year's Life
+Low-Parity Blocks: 81 | Sample at line 2780838:
+    The memory of thee;
+    Lingering, it seems to go,
+    When the wind more full doth flow,
+    Waving the flower to and fro,
+
+GID: 27739 | _First Complete Edition printed September 1890. / MacMillan And Co. / All rights reserved
+Low-Parity Blocks: 79 | Sample at line 1985784:
+    Revels more deep, joy keener than their own.
+    "Into the silence of the groves and woods
+    I will go forth; though something would I say--
+    Something--yet what, I know not; for the Gods
+
+GID: 16436 | To HOUGHTON, MIFFLIN & COMPANY, of Boston, we are indebted for / the use of the following poems: From the copyrighted works of / Longfellow--"The Arrow and the Song," "A Fragment of Hiawatha's
+Low-Parity Blocks: 75 | Sample at line 1453254:
+    I shot an arrow into the air,
+    It fell to earth, I knew not where;
+    For, so swiftly it flew, the sight
+    Could not follow it in its flight.
+
+GID: 27441 | A barking sound the shepherd hears / A chieftain to the Highlands bound / A country life is sweet
+Low-Parity Blocks: 75 | Sample at line 1967900:
+    Piping down the valleys wild
+    Proud Maisie is in the wood
+    Remember us poor Mayers all
+    See the Kitten on the wall
+
+GID: 38529 | PART II _Continued_ / PART II (_Continued_) / What mean these dreams, and hideous forms that rise
+Low-Parity Blocks: 75 | Sample at line 2798089:
+    If York we can hold
+    I'll have you enroll'd;
+    And after you're dead
+    Your names shall be read
+
+GID: 20 | Of that Forbidden Tree, whose mortal tast / Brought Death into the World, and all our woe, / With loss of EDEN, till one greater Man
+Low-Parity Blocks: 5 | Sample at line 5565:
+    Whom we resist.  If then his Providence
+    Out of our evil seek to bring forth good,
+    Our labour must be to pervert that end,
+    And out of good still to find means of evil;
+
+GID: 19 | The Song of Hiawatha is based on the legends and stories of / many North American Indian tribes, but especially those of the / Ojibway Indians of northern Michigan, Wisconsin, and Minnesota.
+Low-Parity Blocks: 4 | Sample at line 3012:
+    `T was no bird he saw before him,
+    `T was a beautiful young woman,
+    With the arrow in her bosom!
+    "When her blood fell on the planet,
+
+GID: 58 | I, WHO erewhile the happy Garden sung / By one man's disobedience lost, now sing / Recovered Paradise to all mankind,
+Low-Parity Blocks: 3 | Sample at line 26382:
+    "O ancient Powers of Air and this wide World
+    (For much more willingly I mention Air,
+    This our old conquest, than remember Hell,
+    Our hated habitation), well ye know
+
